@@ -141,7 +141,8 @@ GHC infers the same types on both sides:
                  -> FComp.FCompose b2 a2 (b2 (a2 x0))
 ```
 
-
+TODOs
+-----
 
 TODO  interchange law:     
       (β' ⋅ α') ∘ (β ⋅ α) = (β' ∘ β) ⋅ (α' ∘ α)
