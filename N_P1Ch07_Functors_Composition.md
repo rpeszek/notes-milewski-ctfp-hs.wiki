@@ -123,14 +123,13 @@ Short recap to understand KCategory and kind system:
 ----------------------------------------------------
 (TODO is this section even needed?)  
 Functors are structure preserving mappings between categories.
-
-In Haskell, the term functor is almost synonymous with instances of `Data.Functor` typeclass. 
-Functors and are type constructors `f` (such as `List`, `Maybe`, `Either r`, `(r ->)`) that also know how to map 
-functions to functions (`fmap:: (a -> b) -> f a -> f b`). 
+In Haskell, the term functor is almost synonymous with instances of `Data.Functor` typeclass (and this is how I am using it). 
+These functors map functions (Hask category morphisms) to functions (`fmap:: (a -> b) -> f a -> f b`) and 
+types (Hask category objects) to types (`a` tp `f a`).
 They are structure preserving but Haskell does not typecheck this aspect and leaves the proof obligation to the programmer.
 
-If we ignore the action of functors on morphisms (functions), we can think of Haskell functors as just acting on objects
-(types).  With that reduced viewpoint, functors are 'type-level' functions that map types to types and have kind `* -> *`.  
+If we ignore the action of functors on functions, we can think of Haskell functors as just acting on types.
+With that reduced viewpoint, functors are 'type-level' functions that map types to types and have kind `* -> *`.  
 Functor typeclass defined in `Data.Functor` can be viewed as having kind signature `(* -> *) -> Constraint`.
 
 Note that our `FCompose` does not just compose functors. It can compose more general type expressions of kind `* -> *`.
