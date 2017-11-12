@@ -20,7 +20,7 @@ annotation
 ### TOC
 #### Notes about Part 1 of the Book.  
 Ready for viewing  
-- [Chapter 7. Functor Composition](P1Ch07_Functors_Composition)
+- [Chapter 7. Functor Composition](N_P1Ch07_Functors_Composition)
 
 Almost ready for viewing  
 - [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations)
