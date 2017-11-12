@@ -4,8 +4,9 @@ Work in progress
 This wiki contains markdown versions of literate Haskell notes from reading Bartosz Milewski's book 
 [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/).
 
-When reading the book, I think about and write code examples and (incomplete but focused) notes. 
-This project makes this code and notes public.  
+This is my second reading of the book. To get more out of it, I write code 
+examples and (incomplete but focused) notes.  
+This project makes my notes and code examples public.  
 Category theory is a very abstract subject, but I am trying to dedicate some amount of time to 
 thinking about practical examples.   
 At the end, the most important benefit is the understanding we
