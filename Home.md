@@ -4,13 +4,11 @@ Work in progress
 This wiki contains markdown versions of literate Haskell notes from reading Bartosz Milewski's book 
 [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/).
 
-This is my second reading of the book. To get more out of it, I write code 
-examples and (incomplete but focused) notes.  
+This is my second reading of the book. To get more out of it, I decided to dedicate some 
+time to finding (or coming up with) more code examples.  
 This project makes my notes and code examples public.  
-Category theory is a very abstract subject, but I am trying to dedicate some amount of time to 
-thinking about practical examples.   
-At the end, the most important benefit is the understanding we
-get from internalizing books like this, but I do hope that someone will find my examples useful too.
+Category theory is a very abstract subject. I hope my notes and code will help
+others struggling with CT. Internalizing this book will make all of us better programmers. 
 
 ### Common conventions used in my notes
 - `:` is added to type level operators, for example `:.` is type level composition
