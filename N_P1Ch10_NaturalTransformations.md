@@ -217,7 +217,16 @@ For programming, the devil is in the details so the precise type signature (abov
 
 TODO Still it is nice to see this play out some in the code
 
+```Haskell
+ ntId:: Identity :~> Identity
+ ntId = id
+```
  
+```Haskell
+ iso :: a1 :. b1 :~> (a2 :. b2 :~> a3 :. b3) 
+ iso = undefined
+```
+
 TODO Kind level definition?
 
 
