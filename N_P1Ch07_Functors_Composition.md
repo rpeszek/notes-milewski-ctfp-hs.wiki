@@ -104,7 +104,7 @@ Left and right identity laws are equally easy to verify.
 Equi-composition
 ----------------
 We are forced to deal with isomorphism because of newtype. A more structural type composition would produce
-strict equality (LiberalTypeSynonyms pragma is required to do this): 
+strict equality (`LiberalTypeSynonyms` pragma is required to do this): 
 
 ```Haskell
  type Comp f g a = f (g a)
