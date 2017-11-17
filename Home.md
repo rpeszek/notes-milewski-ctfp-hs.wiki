@@ -25,5 +25,5 @@ Ready for viewing (with some minor TODOs):
 Almost ready for viewing:  
 (more soon)
 
-Complete work-in-progress (reader stay away):   
+Work-in-progress (reader stay away):   
 (more soon)
