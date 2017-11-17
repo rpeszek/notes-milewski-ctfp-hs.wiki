@@ -18,10 +18,12 @@ annotation
 
 ### TOC
 #### Notes about Part 1 of the Book.  
-Ready for viewing  
-- [Chapter 7. Fuctors - Notes Functor Composition only](N_P1Ch07_Functors_Composition)
-
-Almost ready for viewing  
+Ready for viewing (with some minor TODOs): 
+- [Chapter 7. Functors - Notes on Functor Composition only](N_P1Ch07_Functors_Composition)
 - [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations)
 
-Complete work-in-progress (reader stay away)   
+Almost ready for viewing:  
+(more soon)
+
+Complete work-in-progress (reader stay away):   
+(more soon)
