@@ -1,10 +1,8 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch01a_LimitsColimitsExtas.lhs](../blob/master/src/CTNotes/P2Ch01a_LimitsColimitsExtas.lhs)
 
-Work in progress
-
 CTFP Part 2 Chapter 1. Limits and Colimits - example from category-extras 
 =========================================================================
-Edward Kmett `category-extras` package contains a straightforward defining of limit and colimit 
+Edward Kmett's `category-extras` package contains a straightforward defining of limit and colimit 
 for Haskell `Data.Functor` functors.  
 This note maps `category-extras` definitions to universal construction of limit presented in
 [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) 
