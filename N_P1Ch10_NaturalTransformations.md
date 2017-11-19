@@ -1,7 +1,5 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P1Ch10_NaturalTransformations.lhs](../blob/master/src/CTNotes/P1Ch10_NaturalTransformations.lhs)
 
-TODO work in progress
-
 CTFP Part 1 Chapter 10. Natural Transformations
 ===============================================
 Natural Transformations (NTs for short) are building blocks to a lot of category theory and are ubiquitous in Haskell.
