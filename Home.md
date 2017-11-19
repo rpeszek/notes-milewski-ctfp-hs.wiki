@@ -28,7 +28,7 @@ Almost ready for viewing:
 Work-in-progress (reader stay away):   
 (more soon)
 
-#### Notes about Part 2 of the Book.  
+#### Notes about Part 2.  
 Ready for viewing (with some minor TODOs): 
 - [Chapter 1. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch01a_LimitsColimitsExtas)
 
@@ -36,4 +36,4 @@ Almost ready for viewing:
 (more soon)
 
 Work-in-progress (reader stay away):   
-(more soon)
+- [Chapter 1. Continuity - some not continuous functors](N_P2Ch01b_Continuity)
