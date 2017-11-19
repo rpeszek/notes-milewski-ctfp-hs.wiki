@@ -30,11 +30,10 @@ Work-in-progress (reader stay away):
 
 #### Notes about Part 2 of the Book.  
 Ready for viewing (with some minor TODOs): 
-(more soon)
+- [Chapter 1. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch01a_LimitsColimitsExtas)
 
 Almost ready for viewing:  
 (more soon)
 
 Work-in-progress (reader stay away):   
-- [Chapter 1. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch01a_LimitsColimitsExtas)
 (more soon)
