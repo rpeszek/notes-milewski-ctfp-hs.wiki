@@ -1,4 +1,4 @@
->_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch01a_LimitsColimitsExtas.lhs](../blob/master/src/CTNotes/P2Ch01a_LimitsColimitsExtas.lhs)
+>_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch01a_LimitsColimitsExtras.lhs](../blob/master/src/CTNotes/P2Ch01a_LimitsColimitsExtras.lhs)
 
 CTFP Part 2 Chapter 1. Limits and Colimits - example from category-extras 
 =========================================================================
@@ -15,7 +15,7 @@ This note maps `category-extras` definitions to universal construction of limit 
 ```
 
 ```Haskell
- module CTNotes.P2Ch01a_LimitsColimitsExtas where
+ module CTNotes.P2Ch01a_LimitsColimitsExtras where
  import CTNotes.P1Ch10_NaturalTransformations ((:~>))
  import Data.Functor.Identity (Identity(..))
  import Data.Functor.Const (Const(..))
