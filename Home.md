@@ -30,10 +30,11 @@ Work-in-progress (reader stay away):
 
 #### Notes about Part 2.  
 Ready for viewing (with some minor TODOs): 
-- [Chapter 1. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch01a_LimitsColimitsExtras)
+- [Chapter 1a. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch01a_LimitsColimitsExtras)
+- [Chapter 1b. Continuity - some not continuous functors](N_P2Ch01b_Continuity)
 
 Almost ready for viewing:  
 (more soon)
 
 Work-in-progress (reader stay away):   
-- [Chapter 1. Continuity - some not continuous functors](N_P2Ch01b_Continuity)
+(more soon)
