@@ -1,4 +1,4 @@
->_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch01b_Continuity.lhs](../blob/master/src/CTNotes/P2Ch01b_Continuity.lhs)
+>_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch02b_Continuity.lhs](../blob/master/src/CTNotes/P2Ch02b_Continuity.lhs)
 
 This note explores last section of
 [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) 
@@ -14,7 +14,7 @@ This note shows that functors are mostly not continuous.
  {-# LANGUAGE TypeOperators #-}
  {-# LANGUAGE FlexibleInstances #-}
 
- module CTNotes.P2Ch01b_Continuity where
+ module CTNotes.P2Ch02b_Continuity where
  import GHC.TypeLits
  import Data.Proxy
  import Data.Functor.Const (Const(..))

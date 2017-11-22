@@ -30,9 +30,9 @@ Work-in-progress (reader stay away):
 
 #### Notes about Part 2.  
 Ready for viewing (with some minor TODOs): 
-- [Chapter 2a. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch01a_LimitsColimitsExtras)
-- [Chapter 2b. Continuity - some not continuous functors](N_P2Ch01b_Continuity)
-- [Chapter 3. Free Monad and foldMap](N_P2Ch3_FreeMonoidFoldMap)
+- [Chapter 2a. Limits and Colimits - `category-extras` package in the context of the book](N_P2Ch02a_LimitsColimitsExtras)
+- [Chapter 2b. Continuity - some not continuous functors](N_P2Ch02b_Continuity)
+- [Chapter 3. Free Monad and foldMap](N_P2Ch03_FreeMonoidFoldMap)
 Almost ready for viewing:  
 (more soon)
 

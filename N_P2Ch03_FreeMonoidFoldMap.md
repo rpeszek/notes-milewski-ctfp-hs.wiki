@@ -1,4 +1,4 @@
->_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch3_FreeMonoidFoldMap.lhs](../blob/master/src/CTNotes/P2Ch3_FreeMonoidFoldMap.lhs)
+>_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch03_FreeMonoidFoldMap.lhs](../blob/master/src/CTNotes/P2Ch03_FreeMonoidFoldMap.lhs)
 
 This note explains factorization in free construction of monoid using Haskell. It is the `foldMap`! 
 
@@ -8,7 +8,7 @@ This note explores
 
 
 ```Haskell
- module CTNotes.P2Ch3_FreeMonoidFoldMap where
+ module CTNotes.P2Ch03_FreeMonoidFoldMap where
  import Data.Foldable (foldMap)
  import Data.Monoid
 ```
