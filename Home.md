@@ -26,7 +26,7 @@ Almost ready for viewing:
 (more soon)
 
 Work-in-progress (reader stay away):   
-(more soon)
+- [Chapter 3. Something else than Hask] (N_P1Ch03a_NatsCat)
 
 #### Notes about Part 2.  
 Ready for viewing (with some minor TODOs): 
