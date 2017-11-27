@@ -19,8 +19,8 @@ annotation
 ### TOC
 #### Notes about Part 1 of the Book.  
 Ready for viewing (with some minor TODOs): 
-- [Chapter 3a. Non-Hask categories. Dependently typed example categories based on `Nat`.] (N_P1Ch03a_NatsCat)
-- [Chapter 3b. Non-Hask categories. Dependently typed simple graph categories in Haskell`.] (N_P1Ch03b_FiniteCats)
+- [Chapter 3a. Non-Hask categories - Dependently typed example categories based on `Nat`](N_P1Ch03a_NatsCat)
+- [Chapter 3b. Non-Hask categories - Dependently typed simple graph categories in Haskell](N_P1Ch03b_FiniteCats)
 - [Chapter 7. Functors - Notes on Functor Composition only](N_P1Ch07_Functors_Composition)
 - [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations)
 
