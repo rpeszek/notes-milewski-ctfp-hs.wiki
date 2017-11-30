@@ -1,7 +1,5 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P2Ch02c_Equalizer.lhs](../blob/master/src/CTNotes/P2Ch02c_Equalizer.lhs)
 
-__ Work in progress __
-
 Note about CTFP Part 2 Chapter 2. Limits - Equalizer. 
 =====================================================
 Representing Equalizer in Haskell.  

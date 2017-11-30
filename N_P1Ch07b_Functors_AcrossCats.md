@@ -1,7 +1,5 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P1Ch07b_Functors_AcrossCats.lhs](../blob/master/src/CTNotes/P1Ch07b_Functors_AcrossCats.lhs)
 
-__ Work in progress __
-
 Note about CTFP Part 1 Chapter 7. Functors on non-Hask categories 
 ==================================================================
 Ref: https://hackage.haskell.org/package/category-extras-0.53.5/docs/Control-Functor-Categorical.html
