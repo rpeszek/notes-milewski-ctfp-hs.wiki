@@ -36,7 +36,6 @@ Mostly Ready for viewing (with some TODOs):
 - [Chapter 2c. Equalizer (N_P1Ch03c_Equalizer)](N_P1Ch03c_Equalizer) - see how far I can go trying to define equalizer in Haskell
 - [Chapter 3. Free Monoid (N_P2Ch03_FreeMonoidFoldMap)](N_P2Ch03_FreeMonoidFoldMap) - my eureka moment that `foldMap` is free monoid construction 
 - [Chapter 5. Yoneda (N_P2Ch05a_YonedaAndMap)](N_P2Ch05a_YonedaAndMap) - Hask Yoneda Lemma as stronger, freer, and faster `fmap`
-- [Chapter 5. Yoneda (N_P2Ch05b_YonedaNonHask)](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
 
 Work-in-progress (reader stay away):   
-(more soon)
+- [Chapter 5. Yoneda (N_P2Ch05b_YonedaNonHask)](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
