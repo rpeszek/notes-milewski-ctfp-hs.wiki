@@ -28,6 +28,7 @@ Mostly Ready for viewing (with some TODOs):
 
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
+- [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 #### Notes about Part 2.  
 Mostly Ready for viewing (with some TODOs): 
