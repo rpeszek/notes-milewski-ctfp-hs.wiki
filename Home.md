@@ -19,29 +19,24 @@ annotation
 
 ### TOC
 #### Notes about Part 1 of the Book.  
-Ready for viewing (with some TODOs): 
-- [Chapter 3a. Non-Hask categories - example 'dependently typed' categories based on `Nat`](N_P1Ch03a_NatsCat)
-- [Chapter 3b. Non-Hask categories - simple 'dependently typed' directed graph categories in Haskell](N_P1Ch03b_FiniteCats)
-- [Chapter 7a. Functors - notes on Functor Composition](N_P1Ch07_Functors_Composition)
-- [Chapter 7b. Functors that are not endofunctors on Hask in Haskell](N_P1Ch07b_Functors_AcrossCats)
-- [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations)
-
-Almost ready for viewing:  
-(more soon)
+Mostly Ready for viewing (with some TODOs): 
+- [Chapter 3a. Categories (N_P1Ch03a_NatsCat)](N_P1Ch03a_NatsCat) - Non-Hask example 'dependently typed' categories based on `Nat`
+- [Chapter 3b. Categories (N_P1Ch03b_FiniteCats)](N_P1Ch03b_FiniteCats) - Non-Hask simple directed graph categories with GADTs and DataKinds
+- [Chapter 7a. Functors (N_P1Ch07_Functors_Composition)](N_P1Ch07_Functors_Composition) - Hask Functor Composition
+- [Chapter 7b. Functors (N_P1Ch07b_Functors_AcrossCats)](N_P1Ch07b_Functors_AcrossCats) Non-Hask Functors in Haskell
+- [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations) Hask Natural Transformations
 
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
 
 #### Notes about Part 2.  
-Ready for viewing (with some TODOs): 
-- [Chapter 2a. Limits and Colimits - `category-extras` Limit and Colimit in the context of the book](N_P2Ch02a_LimitsColimitsExtras)
-- [Chapter 2b. Continuity - some not continuous functors and 'dependently typed' proofs in Haskell](N_P2Ch02b_Continuity)
-- [Chapter 2c. Equalizer - see how far I can go trying to define equalizer in Haskell](N_P1Ch03c_Equalizer)
-- [Chapter 3. Free Monad and foldMap, my eureka moment](N_P2Ch03_FreeMonoidFoldMap)
-- [Chapter 5. N_P2Ch05a_YonedaAndMap - Yoneda Lemma as stronger, freer, and faster `fmap`](N_P2Ch05a_YonedaAndMap)
-
-Almost ready for viewing:  
-(more soon)
+Mostly Ready for viewing (with some TODOs): 
+- [Chapter 2a. Limits and Colimits (N_P2Ch02a_LimitsColimitsExtras)](N_P2Ch02a_LimitsColimitsExtras) - `category-extras` Limit and Colimit in the context of the book
+- [Chapter 2b. Continuity (N_P2Ch02b_Continuity)](N_P2Ch02b_Continuity) - some not continuous Hask functors and 'dependently typed' proofs in Haskell
+- [Chapter 2c. Equalizer (N_P1Ch03c_Equalizer)](N_P1Ch03c_Equalizer) - see how far I can go trying to define equalizer in Haskell
+- [Chapter 3. Free Monoid (N_P2Ch03_FreeMonoidFoldMap)](N_P2Ch03_FreeMonoidFoldMap) - my eureka moment that `foldMap` is free monoid construction 
+- [Chapter 5. Yoneda (N_P2Ch05a_YonedaAndMap)](N_P2Ch05a_YonedaAndMap) - Hask Yoneda Lemma as stronger, freer, and faster `fmap`
+- [Chapter 5. Yoneda (N_P2Ch05b_YonedaNonHask)](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
 
 Work-in-progress (reader stay away):   
-- [N_P2Ch05b_YonedaNonHask - Investigation of Yoneda from non-Hask categories](N_P2Ch05b_YonedaNonHask)
+(more soon)
