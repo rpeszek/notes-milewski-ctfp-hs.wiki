@@ -5,7 +5,8 @@ This wiki contains markdown versions of literate Haskell notes from reading Bart
 [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/).
 
 This is my second reading of the book. To get more out of it, I decided to dedicate some 
-time to finding (or coming up with) more code examples.  
+time to finding (or coming up with) more code examples. For example, how to implement non-Hask categories,
+how to express product category, ...
 This project makes my notes and code examples public.  
 Category theory is a very abstract subject. I hope my notes and code will help
 others struggling with CT. Internalizing this book will make all of us better programmers. 
@@ -23,11 +24,12 @@ Mostly Ready for viewing (with some TODOs):
 - [Chapter 3a. Categories (N_P1Ch03a_NatsCat)](N_P1Ch03a_NatsCat) - Non-Hask example 'dependently typed' categories based on `Nat`
 - [Chapter 3b. Categories (N_P1Ch03b_FiniteCats)](N_P1Ch03b_FiniteCats) - Non-Hask simple directed graph categories with GADTs and DataKinds
 - [Chapter 7a. Functors (N_P1Ch07_Functors_Composition)](N_P1Ch07_Functors_Composition) - Hask Functor Composition
-- [Chapter 7b. Functors (N_P1Ch07b_Functors_AcrossCats)](N_P1Ch07b_Functors_AcrossCats) Non-Hask Functors in Haskell
+- [Chapter 7b. Functors (N_P1Ch07b_Functors_AcrossCats)](N_P1Ch07b_Functors_AcrossCats) Non-Hask Functors (`CFunctor`) in Haskell
 - [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations) Hask Natural Transformations
 
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
+- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, `BiFunctor` is a `CFunctor`!
 - [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 #### Notes about Part 2.  
