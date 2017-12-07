@@ -29,7 +29,7 @@ Mostly Ready for viewing (with some TODOs):
 
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
-- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, `BiFunctor` is a `CFunctor`!
+- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, combining conceptual packages `category-extras` and `data-category` BiFunctor` is the same as `CFunctor`
 - [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 #### Notes about Part 2.  
