@@ -6,10 +6,10 @@ This wiki contains markdown versions of literate Haskell notes from reading Bart
 
 This is my second reading of the book. To get more out of it, I decided to dedicate some 
 time to finding (or coming up with) more code examples. For example, how to implement non-Hask categories,
-how to express product category, ...
-This project makes my notes and code examples public.  
+how to express product category, etc. 
+This project makes these conceptual code examples public.  
 Category theory is a very abstract subject. I hope my notes and code will help
-others struggling with CT. Internalizing this book will make all of us better programmers. 
+others struggling with CT. Internalizing Milewski's book will make all of us better programmers. 
 
 ### Common conventions used in my notes
 - `:` is added to type level operators, for example `:.` is type level composition
@@ -29,7 +29,7 @@ Mostly Ready for viewing (with some TODOs):
 
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
-- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, combining conceptual packages `category-extras` and `data-category` BiFunctor` is the same as `CFunctor`
+- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, combining conceptual packages `category-extras` and `data-category` Bifunctor is the same as `CFunctor`
 - [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 #### Notes about Part 2.  
@@ -42,3 +42,11 @@ Mostly Ready for viewing (with some TODOs):
 
 Work-in-progress (reader stay away):   
 - [Chapter 5. Yoneda (N_P2Ch05b_YonedaNonHask)](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
+
+#### Notes about Part 3.
+Mostly Ready for viewing (with some TODOs): 
+(soon)
+
+Work-in-progress (reader stay away):   
+- [Chapter 2a Exponential as Adjunction (N_P3Ch02a_CurryAdj)](N_P3Ch02a_CurryAdj)
+- [Chapter 2b Non-Hask adjunction, Product as Adjunction (N_P3Ch02b_AdjNonHask)](N_P3Ch02b_AdjNonHask)
