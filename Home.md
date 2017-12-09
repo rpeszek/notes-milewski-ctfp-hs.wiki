@@ -30,6 +30,7 @@ Mostly Ready for viewing (with some TODOs):
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
 - [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, combining conceptual packages `category-extras` and `data-category` Bifunctor is the same as `CFunctor`
+- [N_P1Ch08b_BiFunctorComposition](N_P1Ch08b_BiFunctorComposition)
 - [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 #### Notes about Part 2.  
@@ -50,3 +51,4 @@ Mostly Ready for viewing (with some TODOs):
 Work-in-progress (reader stay away):   
 - [Chapter 2a Exponential as Adjunction (N_P3Ch02a_CurryAdj)](N_P3Ch02a_CurryAdj)
 - [Chapter 2b Non-Hask adjunction, Product as Adjunction (N_P3Ch02b_AdjNonHask)](N_P3Ch02b_AdjNonHask)
+- [Chapter 2c N_P3Ch02c_AdjProps](N_P3Ch02c_AdjProps)

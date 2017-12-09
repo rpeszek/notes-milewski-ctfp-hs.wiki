@@ -15,11 +15,11 @@ Book ref: [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-prog
 [Part 1. Ch.8 Functoriality](https://bartoszmilewski.com/2015/02/03/functoriality/).
  
 ```Haskell
- {-# LANGUAGE TypeFamilies, TypeOperators, GADTs, FlexibleContexts, PolyKinds, UndecidableInstances #-}
+ {-# LANGUAGE TypeFamilies, TypeOperators, GADTs, FlexibleContexts, PolyKinds, UndecidableInstances, InstanceSigs #-}
 
  module CTNotes.P1Ch08a_BiFunctorAsFunctor where
  import Control.Category
- import Prelude(undefined, ($))
+ import Prelude hiding ((.), id)
  import CTNotes.P1Ch07b_Functors_AcrossCats
 ```
  
@@ -52,7 +52,20 @@ Definition of BiFunctor from the book:
       second :: (b -> d) -> f a b -> f a d
       second = bimap id
 ```
+
+with 2 examples copied as well:
+ 
+```Haskell
+ instance Bifunctor (,) where
+     bimap :: (a -> c) -> (b -> d) -> (a, b) -> (c, d)
+     bimap g h (a,b) = (g a, h b)
   
+ instance Bifunctor Either where
+     bimap :: (a -> c) -> (b -> d) -> Either a b -> Either c d
+     bimap g h (Left a) = Left (g a)
+     bimap g h (Right b) = Right (h b)
+```
+ 
 And here we go: 
  
 ```Haskell
@@ -65,4 +78,7 @@ And here we go:
 TODO think about that `id` issue. 
 
 TODO Implement ProFunctor as CFunctor ((<-) :**: (->)) (->)
+  
+
+
  
