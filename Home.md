@@ -53,4 +53,5 @@ Work-in-progress (reader stay away):
 - [Chapter 2b Non-Hask adjunction, Product as Adjunction (N_P3Ch02b_AdjNonHask)](N_P3Ch02b_AdjNonHask)
 - [Chapter 2c N_P3Ch02c_AdjProps](N_P3Ch02c_AdjProps)
 - [Chapter 6a N_P3Ch06a_CTMonads](9N_P3Ch06a_CTMonads)
-- [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories](N_P3Ch06b_FiniteMonads)
+- [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories](N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
+- [Chapter 7a Conway's Game of Life (N_P3Ch07a_GameOfLife)](N_P3Ch07a_GameOfLife)
