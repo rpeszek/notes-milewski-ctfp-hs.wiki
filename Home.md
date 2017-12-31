@@ -25,13 +25,13 @@ Mostly Ready for viewing (with some TODOs):
 - [Chapter 3b. Categories (N_P1Ch03b_FiniteCats)](N_P1Ch03b_FiniteCats) - Non-Hask simple directed graph categories with GADTs and DataKinds
 - [Chapter 7a. Functors (N_P1Ch07_Functors_Composition)](N_P1Ch07_Functors_Composition) - Hask Functor Composition
 - [Chapter 7b. Functors (N_P1Ch07b_Functors_AcrossCats)](N_P1Ch07b_Functors_AcrossCats) Non-Hask Functors (`CFunctor`) in Haskell
+- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category in Haskell, combining conceptual packages `category-extras` and `data-category` Bifunctor is the same as `CFunctor`
+- [N_P1Ch08b_BiFunctorComposition](N_P1Ch08b_BiFunctorComposition) Bifuntor composition presented as `CFunctor` composition.
 - [Chapter 10. Natural Transformations](N_P1Ch10_NaturalTransformations) Hask Natural Transformations
+- [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 Work-in-progress (reader stay away):   
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
-- [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) Product category Hask x Hask (or not-Hask x not-Hask) in Haskell, combining conceptual packages `category-extras` and `data-category` Bifunctor is the same as `CFunctor`
-- [N_P1Ch08b_BiFunctorComposition](N_P1Ch08b_BiFunctorComposition)
-- [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations
 
 #### Notes about Part 2.  
 Mostly Ready for viewing (with some TODOs): 
@@ -40,8 +40,6 @@ Mostly Ready for viewing (with some TODOs):
 - [Chapter 2c. Equalizer (N_P1Ch03c_Equalizer)](N_P1Ch03c_Equalizer) - see how far I can go trying to define equalizer in Haskell
 - [Chapter 3. Free Monoid (N_P2Ch03_FreeMonoidFoldMap)](N_P2Ch03_FreeMonoidFoldMap) - my eureka moment that `foldMap` is free monoid construction 
 - [Chapter 5. Yoneda (N_P2Ch05a_YonedaAndMap)](N_P2Ch05a_YonedaAndMap) - Hask Yoneda Lemma as stronger, freer, and faster `fmap`
-
-Work-in-progress (reader stay away):   
 - [Chapter 5. Yoneda (N_P2Ch05b_YonedaNonHask)](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
 
 #### Notes about Part 3.

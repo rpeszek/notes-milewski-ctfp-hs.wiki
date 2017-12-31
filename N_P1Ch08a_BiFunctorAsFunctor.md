@@ -8,7 +8,7 @@ This note expresses one side of this equivalence in Haskell as an exercise:
 instance (CFunctor f ((->) :**: (->)) (->)) =>  Bifunctor (Curry f)
 ```
 The hard part is implementing product category so the code can express (->) :**: (->) or `Hask :**: Hask`.
-Unfortunately, `:**:` does not implement `Control.Category` `id` because of 
+Unfortunately, presented `:**:` does not implement `Control.Category` `id` because of 
 a type arity strictness. 
 
 Book ref: [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) 
@@ -24,7 +24,7 @@ Book ref: [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-prog
 ```
  
 Following the `data-category` package https://hackage.haskell.org/package/data-category-0.7
-I define product of categories as (I am using a more relaxed kind signature) 
+I define product of categories (I am using a more relaxed kind signature) as:  
  
 ```Haskell
  data (:**:) :: (k -> k -> *) -> (k -> k -> *) -> * -> * -> * where
@@ -37,7 +37,7 @@ So instance of `Control.Category` is only partially implemented:
 
 ```Haskell
  instance (Category c1, Category c2) => Category (c1 :**: c2) where
-    id = undefined -- id :**: id  -- not general enough, supports objects of kind k only
+    id = undefined -- id :**: id  
     (a1 :**: a2) . (b1 :**: b2) = (a1 . b1) :**: (a2 . b2)
 ```
  
@@ -53,7 +53,7 @@ Definition of BiFunctor from the book:
       second = bimap id
 ```
 
-with 2 examples copied as well:
+with 2 examples copied for a reference:
  
 ```Haskell
  instance Bifunctor (,) where
@@ -75,8 +75,8 @@ And here we go:
      bimap ac bd (Curry fp) = Curry $ cmap (ac :**: bd) fp 
 ```
 
-TODO think about that `id` issue. 
-
+__TODOs__
+TODO think about that `id` issue.   
 TODO Implement ProFunctor as CFunctor ((<-) :**: (->)) (->)
   
 
