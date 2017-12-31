@@ -1,6 +1,6 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P3Ch09b_AlgebraAndFree.lhs](../blob/master/src/CTNotes/P3Ch09b_AlgebraAndFree.lhs)
 
-__ Very much work-in-progress __
+__Very much work-in-progress__  
 Various side notes about F-algerbas T-algerbars and the Free monad.
 
 ```Haskell
@@ -29,8 +29,7 @@ Note: the initial algebra of the list functor is isomorphic to:
 ```
 
 Free Monad 
-----------
- 
+---------- 
 There is category Mnd where objects are monads and morphisms are natural transformations 
 that play nice with monad structure. This category can also be viewed as category of monoids in 
 monoidal category of endofunctors with composition.  Endo is std category of endofunctors.
@@ -65,7 +64,6 @@ deeper here? (TODO)
 
 Free Monad adjunction and F-algebras
 ------------------------------------
-
 ```
 U:: F-Alg -> Hask
 U (f, a, ev) = a  

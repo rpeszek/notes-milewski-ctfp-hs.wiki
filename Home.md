@@ -55,4 +55,6 @@ Work-in-progress (reader stay away):
 - [Chapter 6a N_P3Ch06a_CTMonads](9N_P3Ch06a_CTMonads)
 - [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories](N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
 - [Chapter 7a Conway's Game of Life (N_P3Ch07a_GameOfLife)](N_P3Ch07a_GameOfLife)
-- [Chapter 7b [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad)]
+- [Chapter 7b (N_P3Ch07b_Comonad)](N_P3Ch07b_Comonad)]
+- [Chapter 8 (N_P3Ch08a_Falg) Notes about F-algeras, iso-equi recursion, uniqueness condition, finite example](N_P3Ch08a_Falg)
+- [Chapter 9 (N_P3Ch09a_Talg) Loose notes about Free Monad, free-forgetful adjunction and f-algebras](N_P3Ch09a_Talg)
