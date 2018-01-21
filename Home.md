@@ -44,7 +44,8 @@ Mostly Ready for viewing (with some TODOs):
 
 #### Notes about Part 3.
 Mostly Ready for viewing (with some TODOs): 
-(soon)
+- [Chapter 12 Enriched Categories (N_P3Ch12a_EnrichedPreorder)](N_P3Ch12a_EnrichedPreorder) - Preorder 
+example.
 
 Work-in-progress (reader stay away):   
 - [Chapter 2a Exponential as Adjunction (N_P3Ch02a_CurryAdj)](N_P3Ch02a_CurryAdj)
@@ -55,4 +56,7 @@ Work-in-progress (reader stay away):
 - [Chapter 7a Conway's Game of Life (N_P3Ch07a_GameOfLife)](N_P3Ch07a_GameOfLife)
 - [Chapter 7b (N_P3Ch07b_Comonad)](N_P3Ch07b_Comonad)]
 - [Chapter 8 (N_P3Ch08a_Falg) Notes about F-algeras, iso-equi recursion, uniqueness condition, finite example](N_P3Ch08a_Falg)
-- [Chapter 9 (N_P3Ch09a_Talg) Loose notes about Free Monad, free-forgetful adjunction and f-algebras](N_P3Ch09a_Talg)
+- [Chapter 9 (N_P3Ch09b_AlgebraAndFree) Loose notes about Free Monad, free-forgetful adjunction and f-algebras](N_P3Ch09b_AlgebraAndFree)
+- [Chapter 11 Kan Extensions (N_P3Ch11a_KanExt)](N_P3Ch11a_KanExt)
+- [Chapter 12 Enriched Categories (N_P3Ch12a_HaskEnrich)](N_P3Ch12a_HaskEnrich) - enriching over Hask 
+is what we often do
