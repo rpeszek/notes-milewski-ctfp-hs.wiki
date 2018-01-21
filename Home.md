@@ -44,7 +44,7 @@ Mostly Ready for viewing (with some TODOs):
 
 #### Notes about Part 3.
 Mostly Ready for viewing (with some TODOs): 
-- [Chapter 12 Enriched Categories (N_P3Ch12a_EnrichedPreorder)](N_P3Ch12a_EnrichedPreorder) - Preorder 
+- [Chapter 12 Enriched Categories (N_P3Ch12b_EnrichedPreorder)](N_P3Ch12b_EnrichedPreorder) - Preorder 
 example.
 
 Work-in-progress (reader stay away):   
