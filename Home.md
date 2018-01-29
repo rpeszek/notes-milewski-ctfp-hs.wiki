@@ -46,6 +46,7 @@ Mostly Ready for viewing (with some TODOs):
 Mostly Ready for viewing (with some TODOs): 
 - [Chapter 12 Enriched Categories (N_P3Ch12b_EnrichedPreorder)](N_P3Ch12b_EnrichedPreorder) - Preorder 
 example.
+- [Chapter 15 Span Bicategory (N_P3Ch15a_Spans)](N_P3Ch15a_Spans) - detailed notes about bicategory `Span`
 
 Work-in-progress (reader stay away):   
 - [Chapter 2a Exponential as Adjunction (N_P3Ch02a_CurryAdj)](N_P3Ch02a_CurryAdj)
