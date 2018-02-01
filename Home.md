@@ -46,14 +46,16 @@ Mostly Ready for viewing (with some TODOs):
 Mostly Ready for viewing (with some TODOs): 
 - [Chapter 12 Enriched Categories (N_P3Ch12b_EnrichedPreorder)](N_P3Ch12b_EnrichedPreorder) - Preorder 
 example.
-- [Chapter 15 Span Bicategory (N_P3Ch15a_Spans)](N_P3Ch15a_Spans) - detailed notes about bicategory `Span`
+- [Chapter 15 Span Bicategory (N_P3Ch15a_Spans)](N_P3Ch15a_Spans) - detailed notes about bicategory _Span_
+- [Chapter 15 Category as a Monad (N_P3Ch15b_CatsAsMonads)](N_P3Ch15b_CatsAsMonads) - Haskell take on 
+"a category is just a monad in the bicategory of spans"
 
 Work-in-progress (reader stay away):   
 - [Chapter 2a Exponential as Adjunction (N_P3Ch02a_CurryAdj)](N_P3Ch02a_CurryAdj)
 - [Chapter 2b Non-Hask adjunction, Product as Adjunction (N_P3Ch02b_AdjNonHask)](N_P3Ch02b_AdjNonHask)
 - [Chapter 2c N_P3Ch02c_AdjProps](N_P3Ch02c_AdjProps)
 - [Chapter 6a N_P3Ch06a_CTMonads](9N_P3Ch06a_CTMonads)
-- [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories](N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
+- [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories (N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
 - [Chapter 7a Conway's Game of Life (N_P3Ch07a_GameOfLife)](N_P3Ch07a_GameOfLife)
 - [Chapter 7b (N_P3Ch07b_Comonad)](N_P3Ch07b_Comonad)]
 - [Chapter 8 (N_P3Ch08a_Falg) Notes about F-algeras, iso-equi recursion, uniqueness condition, finite example](N_P3Ch08a_Falg)
