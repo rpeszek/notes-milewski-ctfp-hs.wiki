@@ -37,7 +37,7 @@ Work-in-progress (reader stay away):
 Mostly Ready for viewing (with some TODOs): 
 - [Chapter 2a. Limits and Colimits (N_P2Ch02a_LimitsColimitsExtras)](N_P2Ch02a_LimitsColimitsExtras) - `category-extras` Limit and Colimit in the context of the book
 - [Chapter 2b. Continuity (N_P2Ch02b_Continuity)](N_P2Ch02b_Continuity) - some not continuous Hask functors and 'dependently typed' proofs in Haskell
-- [Chapter 2c. Equalizer (N_P1Ch03c_Equalizer)](N_P1Ch03c_Equalizer) - see how far I can go trying to define equalizer in Haskell
+- [Chapter 2c. Equalizer (N_P2Ch02c_Equalizer)](N_P2Ch02c_Equalizer) - see how far I can go trying to define equalizer in Haskell
 - [Chapter 3. Free Monoid (N_P2Ch03_FreeMonoidFoldMap)](N_P2Ch03_FreeMonoidFoldMap) - my eureka moment that `foldMap` is free monoid construction 
 - [Chapter 5. Yoneda (N_P2Ch05a_YonedaAndMap)](N_P2Ch05a_YonedaAndMap) - Hask Yoneda Lemma as stronger, freer, and faster `fmap`
 - [Chapter 5. Yoneda (N_P2Ch05b_YonedaNonHask)](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
