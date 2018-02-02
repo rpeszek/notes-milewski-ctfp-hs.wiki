@@ -1,6 +1,12 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P3Ch07a_GameOfLife.lhs](../blob/master/src/CTNotes/P3Ch07a_GameOfLife.lhs)
 
-__Work in progress__   
+Implementation of Conway's game of life 
+[wikipedia](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
+using store comonad.
+This solves the challenge problem from 
+[CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
+[P3 Ch7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/).
+  
 
 ```Haskell
  module CTNotes.P3Ch07a_GameOfLife where
