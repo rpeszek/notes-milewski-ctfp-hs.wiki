@@ -59,6 +59,8 @@ in Haskell
 - [Chapter 7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/). 
     * Note [N_P3Ch07a_GameOfLife](N_P3Ch07a_GameOfLife) - Conway's Game of Life
     * Note [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad) - Loose notes about comonad.
+- [Chapter 8 F-Algeras](https://bartoszmilewski.com/2017/02/28/f-algebras/)
+    * Note [N_P3Ch08a_Falg](N_P3Ch08a_Falg) - About F-algeras, iso-equi recursion, uniqueness condition, example using finite category.
 - [Chapter 12 Enriched Categories](https://bartoszmilewski.com/2017/05/13/enriched-categories/). 
     * Note [N_P3Ch12a_HaskEnrich](N_P3Ch12a_HaskEnrich) - `PolyKinds` is enriching over Hask 
     * Note [N_P3Ch12b_EnrichedPreorder](N_P3Ch12b_EnrichedPreorder) - Preorder 
