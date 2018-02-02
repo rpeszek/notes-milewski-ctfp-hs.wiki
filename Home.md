@@ -69,7 +69,7 @@ example in conceptual Haskell code.
 "category is just a monad in the bicategory of spans"
 
 Work-in-progress (reader stay away):   
-- [Chapter 6a N_P3Ch06a_CTMonads](9N_P3Ch06a_CTMonads)
+- [Chapter 6a N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads)
 - [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories (N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
 - [Chapter 8 (N_P3Ch08a_Falg) Notes about F-algeras, iso-equi recursion, uniqueness condition, finite example](N_P3Ch08a_Falg)
 - [Chapter 9 (N_P3Ch09b_AlgebraAndFree) Loose notes about Free Monad, free-forgetful adjunction and f-algebras](N_P3Ch09b_AlgebraAndFree)
