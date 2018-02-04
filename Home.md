@@ -63,7 +63,7 @@ in Haskell
     * Note [N_P3Ch08a_Falg](N_P3Ch08a_Falg) - About F-algeras, iso-equi recursion, uniqueness condition, example using finite category.
     * Note [N_P3Ch08b_FalgFreeMonad](N_P3Ch08b_FalgFreeMonad) - Relation between Free Monad and F-algebras.
 - [Chapter 9 Algeras for monads](https://bartoszmilewski.com/2017/03/14/algebras-for-monads/)
-    * Note [P3Ch09a_Talg](P3Ch09a_Talg) - Side-note about structure of the category of monad algebras for the monad obtained from free-forgetful adjunction
+    * Note [N_P3Ch09a_Talg](N_P3Ch09a_Talg) - Side-note about structure of the category of monad algebras for the monad obtained from free-forgetful adjunction
 - [Chapter 12 Enriched Categories](https://bartoszmilewski.com/2017/05/13/enriched-categories/). 
     * Note [N_P3Ch12a_HaskEnrich](N_P3Ch12a_HaskEnrich) - `PolyKinds` is enriching over Hask 
     * Note [N_P3Ch12b_EnrichedPreorder](N_P3Ch12b_EnrichedPreorder) - Preorder 
