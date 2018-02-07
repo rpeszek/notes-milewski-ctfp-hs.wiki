@@ -64,6 +64,8 @@ in Haskell
     * Note [N_P3Ch08b_FalgFreeMonad](N_P3Ch08b_FalgFreeMonad) - Relation between Free Monad and F-algebras.
 - [Chapter 9 Algeras for monads](https://bartoszmilewski.com/2017/03/14/algebras-for-monads/)
     * Note [N_P3Ch09a_Talg](N_P3Ch09a_Talg) - Side-note about structure of the category of monad algebras for the monad obtained from free-forgetful adjunction
+- [Chapter 11 Kan Extensions](https://bartoszmilewski.com/2017/04/17/kan-extensions/) 
+    * Note (N_P3Ch11a_KanExt)](N_P3Ch11a_KanExt) - Various notes on Kan Extensions
 - [Chapter 12 Enriched Categories](https://bartoszmilewski.com/2017/05/13/enriched-categories/). 
     * Note [N_P3Ch12a_HaskEnrich](N_P3Ch12a_HaskEnrich) - `PolyKinds` is enriching over Hask 
     * Note [N_P3Ch12b_EnrichedPreorder](N_P3Ch12b_EnrichedPreorder) - Preorder 
@@ -76,4 +78,3 @@ example in conceptual Haskell code.
 Work-in-progress (reader stay away):   
 - [Chapter 6a N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads)
 - [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories (N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
-- [Chapter 11 Kan Extensions (N_P3Ch11a_KanExt)](N_P3Ch11a_KanExt)
