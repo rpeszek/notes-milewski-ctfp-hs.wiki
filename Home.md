@@ -56,6 +56,8 @@ Mostly Ready for viewing (with some TODOs):
     * Note [N_P3Ch02b_AdjNonHask](N_P3Ch02b_AdjNonHask) - non-Hask adjunction, Product adjunction 
 in Haskell
     * Note [N_P3Ch02c_AdjProps](N_P3Ch02c_AdjProps) - loose notes about adjunction properties
+- [Chapter 6](https://bartoszmilewski.com/2016/12/27/monads-categorically/)
+    * Note [N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads) - loose notes about monads, mostly written for myself
 - [Chapter 7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/). 
     * Note [N_P3Ch07a_GameOfLife](N_P3Ch07a_GameOfLife) - Conway's Game of Life
     * Note [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad) - Loose notes about comonad.
