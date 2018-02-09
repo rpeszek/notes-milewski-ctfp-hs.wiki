@@ -5,11 +5,8 @@ This wiki contains markdown versions of literate Haskell notes from reading Bart
 [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/).
 
 This is my second reading of the book. To get more out of it, I decided to dedicate some 
-time to finding (or coming up with) _conceptual_ code examples. For example, how to implement non-Hask categories,
-how to express product category, etc. 
+time to finding (or coming up with) _conceptual_ code examples. For example, how to express non-Hask categories, how to express a product category, etc. 
 This project makes these conceptual code examples public.  
-Category theory is a very abstract subject. I hope my notes and code will help
-others struggling with CT. Internalizing Milewski's book will make all of us better programmers. 
 
 ### Common conventions used in my notes
 - `:` is added to type level operators, for example `:.` is type level composition
@@ -56,8 +53,9 @@ Mostly Ready for viewing (with some TODOs):
     * Note [N_P3Ch02b_AdjNonHask](N_P3Ch02b_AdjNonHask) - non-Hask adjunction, Product adjunction 
 in Haskell
     * Note [N_P3Ch02c_AdjProps](N_P3Ch02c_AdjProps) - loose notes about adjunction properties
-- [Chapter 6](https://bartoszmilewski.com/2016/12/27/monads-categorically/)
+- [Chapter 6 Monads Categorically](https://bartoszmilewski.com/2016/12/27/monads-categorically/)
     * Note [N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads) - loose notes about monads, mostly written for myself
+    * Note [N_P3Ch06b_FiniteMonads](N_P3Ch06b_FiniteMonads) - work in progress about monads on finite cats
 - [Chapter 7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/). 
     * Note [N_P3Ch07a_GameOfLife](N_P3Ch07a_GameOfLife) - Conway's Game of Life
     * Note [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad) - Loose notes about comonad.
@@ -76,7 +74,3 @@ example in conceptual Haskell code.
     * Note [N_P3Ch15a_Spans](N_P3Ch15a_Spans) - detailed notes about bicategory _Span_
     * Note [N_P3Ch15b_CatsAsMonads](N_P3Ch15b_CatsAsMonads) - Haskell take on 
 "category is just a monad in the bicategory of spans"
-
-Work-in-progress (reader stay away):   
-- [Chapter 6a N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads)
-- [Chapter 6b N_P3Ch06b_FiniteMonads monads on finite categories (N_P3Ch06b_FiniteMonads)](N_P3Ch06b_FiniteMonads)
