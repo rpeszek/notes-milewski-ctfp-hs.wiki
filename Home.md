@@ -21,6 +21,7 @@ Mostly Ready for viewing (with some TODOs):
 * [Chapter 3. Categories Great and Small](https://bartoszmilewski.com/2014/12/05/categories-great-and-small/). 
     * Note [N_P1Ch03a_NatsCat](N_P1Ch03a_NatsCat) - Non-Hask example 'dependently typed' categories based on `Nat`
     * Note [N_P1Ch03b_FiniteCats](N_P1Ch03b_FiniteCats) - Non-Hask simple directed graph categories with GADTs and DataKinds
+    * Note [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats) - Note about discrete categories in Haskell
 - [Chapter 7. Functors](https://bartoszmilewski.com/2015/01/20/functors/). 
     * Note [N_P1Ch07_Functors_Composition](N_P1Ch07_Functors_Composition) - Hask Functor Composition 
     * Note [N_P1Ch07b_Functors_AcrossCats](N_P1Ch07b_Functors_AcrossCats) - General (Non-Hask) Functors (`CFunctor`) in Haskell
