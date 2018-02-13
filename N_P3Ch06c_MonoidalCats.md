@@ -1,6 +1,6 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P3Ch06c_MonoidalCats.lhs](../blob/master/src/CTNotes/P3Ch06c_MonoidalCats.lhs)
 
-Notes on Monoidal Categories in Haskell.  Mostly because I will need them later. 
+Notes on monoidal categories in Haskell.  Mostly because I will need them later. 
 __Very much work-in-progress__  
 
 Refs:: `category-extras`, `categories` packages
@@ -15,7 +15,7 @@ Refs:: `category-extras`, `categories` packages
  import Data.Kind (Type)
 ```
 
-`category-extras`, `categories` define Monoidal in terms of more general type classes: Associative Bifunctor, HasIdentity
+`category-extras`, `categories` define `Monoidal` in terms of more general type classes: Associative Bifunctor, HasIdentity
 This bundles the concept into one and uses less generic approach.  
 `i` plays the role of identity object, `bi` is the tensor product.
 

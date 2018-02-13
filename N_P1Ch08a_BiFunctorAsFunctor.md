@@ -1,7 +1,7 @@
 >_Markdown of literate Haskell program. Program source:_ [/src/CTNotes/P1Ch08a_BiFunctorAsFunctor.lhs](../blob/master/src/CTNotes/P1Ch08a_BiFunctorAsFunctor.lhs)
 
-Notes about CTFP Part 1 Chapter 8. BiFunctor as CFunctor and Product Category
-=============================================================================
+Notes about CTFP Part 1 Chapter 8. Functoriality. BiFunctor as CFunctor and Product Category
+============================================================================================
 In categorical terms, bifunctor is simply a functor from a product category __C x C -> D__.
 In Haskell, the standard bifunctor definition is separate from that of a functor. 
 But, if there was a way to express the product of categories `(:**:)`, 
@@ -18,7 +18,14 @@ Book ref: [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-prog
 [Part 1. Ch.8 Functoriality](https://bartoszmilewski.com/2015/02/03/functoriality/).
  
 ```Haskell
- {-# LANGUAGE TypeFamilies, TypeOperators, GADTs, FlexibleContexts, PolyKinds, UndecidableInstances, InstanceSigs #-}
+ {-# LANGUAGE TypeFamilies
+  , TypeOperators
+  , GADTs
+  , FlexibleContexts
+  , PolyKinds
+  , UndecidableInstances
+  , InstanceSigs 
+   #-}
 
  module CTNotes.P1Ch08a_BiFunctorAsFunctor where
  import Control.Category
