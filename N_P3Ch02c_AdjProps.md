@@ -10,7 +10,9 @@ Book Ref: [CTFP](https://bartoszmilewski.com/2014/10/28/category-theory-for-prog
 
 
 ```Haskell
- {-# LANGUAGE  MultiParamTypeClasses, FlexibleInstances #-}
+ {-# LANGUAGE  MultiParamTypeClasses
+  , FlexibleInstances 
+  #-}
 
  module CTNotes.P3Ch02c_AdjProps where
  import CTNotes.P3Ch02a_CurryAdj
@@ -31,7 +33,7 @@ Composition
          --------->     --------->  
             r2             r1
 ```
-Drawing a picture explains the code:
+Drawing the above picture explains this code:
 
 ```Haskell
  instance (Adjunction l1 r1, Adjunction l2 r2) =>
@@ -80,6 +82,6 @@ Again, drawing a picture explains the code!
 
 Free-Forgetful, Free Monad Adjunction
 --------------------------------------
-See also the end of [N_P3Ch08a_Falg](N_P3Ch09a_Talg) note about relationship between 
+See the end of [N_P3Ch08a_Falg](N_P3Ch09a_Talg) note about relationship between 
 free-forgetful adjunctions and algebras.
  
