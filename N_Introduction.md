@@ -10,7 +10,7 @@ Why read CTFP?  Why study category theory?
  module CTNotes.Introduction where
 ```
 
-I finished my second (I am sure not last) reading of Milewski's book.       
+I finished my second (I am sure not the last) reading of Milewski's book.       
 This note is about what motivated me to read CTFP and why I think we need this book.  
 At work, my group is in the midst of a very serious refactoring and a technology shift.  That change
 follows months of technical discussions.  My experiences at work have motivated this note as well. 
@@ -55,7 +55,7 @@ They may all be equivalent, but as tool sets each offers a unique set of benefit
 They are the three manifestations of the notion of computation.
 
 Philip Wadler distinguishes languages that were created (like one I use at work called Java) from languages that were
-discovered (like various Lambda Calculi).  Other then the scope, this is equivalent to Harper's concept of the divine.  
+discovered (like various Lambda Calculi).  Other than the scope, this is equivalent to Harper's concept of the divine.  
 Software engineers love arguing which code is better (can you get better than a divine?).
 These arguments involve a lot of hand-waving.
 Correspondence to logic is really the best comparator is in such arguments.
@@ -87,10 +87,10 @@ First steps are as simple as a change in the attitude.
 When designing my app I look for soundness and strong theoretical properties. I want to use building blocks 
 that are logically sound. I want to write code that is type-safe. 
 
-Take just type safety as an example and think about Java Object class with its lucky 13? methods.
+Take just type safety as an example and think about Java `Object` class with its lucky 13? methods.
 These methods can be invoked on any object, `"boo".equals(5)` compiles just fine, comparison between 
-String and Integer always returns `false`, 
-and there is a 99.9% chance that comparing String to Integer is an escaped bug! 
+a String and an Integer always returns `false`, 
+and there is a 99.9% chance that comparing a String to an Integer is an escaped bug! 
 
 In reality, any app has monoids, monads, natural transformations, etc, ignoring these is dangerous.
 Monoids, monads, and natural transformations are categorical concepts that come with laws.
@@ -111,7 +111,7 @@ nothing good can possibly come out of equals not being symmetric!
 Exercise for Java coders: play with Java comparators using Dates and Timestamps, 
 is `<` antisymmetric for objects in Java standard library?  
 Better Exercise: try to fix it (fix Java source for Date and Timestamp). 
-It is not easy, is it!  
+It is not easy!  
   
 Here is a fun example violating requirements defined by 
 [java.util.Set.equals](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html#equals-java.lang.Object-), 
@@ -129,20 +129,21 @@ Bugs like this impact thousands (Groovy) to millions (Java) of software engineer
 the economic cost must be significant. 
 
 There is more than one point here: 
- * laws are important and so it proving/certifying them
+ * laws are important and so is proving/certifying them
  * Wadler was right 
+ 
 One way to spot a trinitarianist is by his/her selection of the computing language environment.
 
 __Trust__.  I had tried to convey this idea at work but I have failed. As an engineer I do not need
 to understand monoids, monads, functors, etc, to use them!  I only need to trust that they are important and learn their plumbing. 
 I still will rip the benefits of code that has better correspondence to logic, it will be less buggy and easier to maintain.
 This speaks to the very idea of good engineering. Engineering is about applying science and mathematics to solve practical problems. 
-Great engineers do not need the depth of mathematical knowledge. What they need is the trust in The Queen.  
+Great engineers do not need the depth of mathematical knowledge. What they need is a level of trust in The Queen.  
 
 CTFP is a great companion here. It covers lots of ground while being intuitive and interesting to read. It delivers a list
 of useful concepts and helps building that _trust_.  CTFP replaces fear of formalism with curiosity. Curiosity is what writes 
-interesting programs.
-My goal in my first reading of CTFP was to just get the concepts down and to start applying them to my code (often blindly).
+interesting programs.  
+My goal, in my first reading of CTFP, was to just get the concepts down and to start applying them in my code (often blindly).
  
  
 __Intermediate Trinitarianist__  
