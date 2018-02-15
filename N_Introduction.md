@@ -124,9 +124,11 @@ groovy>  [x == y, x, y]
 
 Result:  [false, [], []]  
 ```
-Implementing equals in Java is far from trivial. Java makes it way harder than it needs to be.  
+Equals is complex enough on its own, but Java makes it way harder than it needs to be.  
 Bugs like this impact thousands (Groovy) to millions (Java) of software engineers, 
-the economic cost must be significant. 
+the economic cost must be significant.  
+_Side-note: in the last example `x` and `y` are two different implementations of Java Set._
+_I am exploiting a common pattern. Binary relations and object inheritance do not mix well.__
 
 There is more than one point here: 
  * laws are important and so is proving/certifying them
@@ -188,9 +190,19 @@ and pencil and paper proofs are still needed. Proofs are often like unit tests t
 and are valid across all possible data scenarios.
 
 A lot of programming is about verifying that things are equivalent, isomorphic in some way.
-One big ticket item here is refactoring, typically the refactored parts of code should work the same before and after. 
-_Equational reasoning_ is the go to technique here but category theory provides a nice set of ready tools 
-for stuff like this (like the Yonada transformation). 
+One big ticket item here is refactoring where, typically, the code 
+should work the same before and after (think performance refactoring). 
+A trinitarianist will use tools like equational reasoning, or some form of structural induction
+to certify refactoring correctness. That all sounds very much like lambda calculus and it is.
+Category theory provides a nice set of ready refactoring tools (like the Yonada transformation).
+
+Or, instead of me doing the refactoring, the compiler could rewrite the code and optimize it.
+This idea extends nicely to fusion/code rewrite optimizations using Haskell Core. 
+Tools like Yonada transformation are especially important in languages where this is not an option.
+
+Any trinitarianist will be interested in the language design. Designing domain specific languages 
+allows programmers to define their own semantic rules. 
+These are the rules of formal reasoning.  
 
 More advanced use of Categories means that I
  * Prove laws about my computations. 
