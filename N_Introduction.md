@@ -67,7 +67,7 @@ These 3 manifestations of code simply are. Questioning that correspondence is li
 Pythagorean Theorem. 
 What we can and often do, however, is to just ignore it!  
 
-Software engineering is founded on a belief that complex logical problems can be solved without 
+Software engineering is founded on a belief that logical problems can be solved without 
 any training in logic. Despite being self-contradictory, this approach works surprisingly well for many
 software products. The limitation of this approach is that it does not scale well with logical complexity. 
 Majority of software engineers do not acknowledge this limitation. 
@@ -94,7 +94,7 @@ and there is a 99.9% chance that comparing String to Integer is an escaped bug!
 
 In reality, any app has monoids, monads, natural transformations, etc, ignoring these is dangerous.
 Monoids, monads, and natural transformations are categorical concepts that come with laws.
-Laws are very important.  Consider this code that uses Java standard library 
+Laws are what is important.  Consider this code that uses Java standard library 
 (I am not indicating the Java version, I am quite sure this will never get fixed)
 ```Groovy
 groovy>  //using Groovy console as a replacement for REPL to see what Java will do
@@ -124,7 +124,9 @@ groovy>  [x == y, x, y]
 
 Result:  [false, [], []]  
 ```
-Implementing equals in Java is far from trivial. Java makes it way harder than it needs to be. 
+Implementing equals in Java is far from trivial. Java makes it way harder than it needs to be.  
+Bugs like this impact thousands (Groovy) to millions (Java) of software engineers, 
+the economic cost must be significant. 
 
 There is more than one point here: 
  * laws are important and so it proving/certifying them
@@ -178,7 +180,7 @@ A more advanced use of types allows me to use compiler to verify things.
 Here are some examples I have played with in this project:
  * [N_P2Ch02b_Continuity](N_P2Ch02b_Continuity) Compiler checks type cardinality [N_P2Ch02b_Continuity](N_P2Ch02b_Continuity), 
  * [N_P3Ch15b_CatsAsMonads](N_P3Ch15b_CatsAsMonads) compiler verifies that 2-cell `mu` in the bicategory of spans is 
- the same as the function composition. 
+ the same as the composition in the underlying category. 
   
 There are limits to what compiler can do (especially true in a language like Haskell) 
 and pencil and paper proofs are still needed. Proofs are often like unit tests that take no time to execute
@@ -219,13 +221,13 @@ Conclusions
 There appear to be 2 very different parts to writing software:  programming and engineering.  
 
 Programming is about logic, proofs, types, categories.  
-Programming is about certifyable software and provable correctness.  
+Programming is about certifiable software and provable correctness.  
 Engineering is pragmatic, suspicious of formalism, and has deadlines.  
 Engineering is about correctness by a lot and lot of testing effort (and, often, ignoring provable incorrectness).  
 
 Programming is a very small share of the overall software development (looking at language usage statistics
 suggest about 1%). My personal interest and bias is clearly on the programming side but I do think of
-myself as an engineer too.  I think current balance point is just wrong, there needs to be more that 1% market share
+myself as an engineer too. I think current balance point is just wrong, there needs to be more that 1% market share
 of programming in software!
   
 Besides, that 1% just proves my point. Writing code is like skiing, driving a car, or anything else.
