@@ -1,12 +1,28 @@
-Work in progress
-----------------
+CTFP Notes 
+==========
 
 This wiki contains markdown versions of literate Haskell notes from reading Bartosz Milewski's book 
 [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/).
 
 This is my second reading of the book. To get more out of it, I decided to dedicate some 
-time to finding (or coming up with) _conceptual_ code examples. For example, how to express non-Hask categories, how to express a product category, etc. 
-This project makes these conceptual code examples public.  
+time to finding (or coming up with) _conceptual_ code examples.
+ 
+I think my notes are ready for public. This project will be a perpetual work in progress, I intend to 
+add to the notes and keep rethinking them as I learn more about the subject. 
+These notes are not perfect and I wrote many of them just for myself.
+
+My focus was on
+* writing conceptual Haskell code to supplement code already in the book
+* including some equational reasoning proofs using Haskell code this is simpler but less general than the 
+mathematical approach in the book
+* expressing non-Hask categories in Haskell, in particular a simple directed graph category with the shape `A->B=>C`
+* supplementing topics in the book with examples using that simple `A->B=>C` category
+* writing down some things that helped me internalize the concepts
+
+Reading some of these notes can feel out of context, unless corresponding chapter in the book is
+read first.  
+This work is not as polished and thought out as Milewski's book, I will slowly try to 
+make it better and deeper. 
 
 ### Common conventions used in my notes
 - `:` is added to type level operators, for example `:.` is type level composition
@@ -16,8 +32,9 @@ This project makes these conceptual code examples public.
 annotation
 
 ### TOC
+* [Introduction](N_Introduction) - why I think this book is great and why I would like more people to read it
+
 #### Notes about Part 1 of the Book.  
-Mostly Ready for viewing (with some TODOs): 
 * [Chapter 3. Categories Great and Small](https://bartoszmilewski.com/2014/12/05/categories-great-and-small/). 
     * Note [N_P1Ch03a_NatsCat](N_P1Ch03a_NatsCat) - Non-Hask example 'dependently typed' categories based on `Nat`
     * Note [N_P1Ch03b_FiniteCats](N_P1Ch03b_FiniteCats) - Non-Hask simple directed graph categories with GADTs and DataKinds
@@ -36,7 +53,6 @@ Work-in-progress (reader stay away):
 - [N_P1Ch03c_DiscreteCats](N_P1Ch03c_DiscreteCats)
 
 #### Notes about Part 2.  
-Mostly Ready for viewing (with some TODOs): 
 - [Chapter 2. Limits and Colimits](https://bartoszmilewski.com/2015/04/15/limits-and-colimits/).  
     * Note [N_P2Ch02a_LimitsColimitsExtras](N_P2Ch02a_LimitsColimitsExtras) - `category-extras` Limit and Colimit in the context of the book
     * Note [N_P2Ch02b_Continuity](N_P2Ch02b_Continuity) - Continuity. Some not continuous Hask functors and 'dependently typed' proofs in Haskell
@@ -48,7 +64,6 @@ Mostly Ready for viewing (with some TODOs):
     * Note [N_P2Ch05b_YonedaNonHask](N_P2Ch05b_YonedaNonHask) - non-Hask Yoneda Lemma, pattern match intuition
 
 #### Notes about Part 3.
-Mostly Ready for viewing (with some TODOs): 
 - [Chapter 2 Adjunctions](https://bartoszmilewski.com/2016/04/18/adjunctions/)
     * Note [N_P3Ch02a_CurryAdj](N_P3Ch02a_CurryAdj) - Exponential from Adjunction notes.
     * Note [N_P3Ch02b_AdjNonHask](N_P3Ch02b_AdjNonHask) - non-Hask adjunction, Product adjunction 
@@ -57,6 +72,7 @@ in Haskell
 - [Chapter 6 Monads Categorically](https://bartoszmilewski.com/2016/12/27/monads-categorically/)
     * Note [N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads) - loose notes about monads, mostly written for myself
     * Note [N_P3Ch06b_FiniteMonads](N_P3Ch06b_FiniteMonads) - work in progress about monads on finite cats
+    * Note [N_P3Ch06c_MonoidalCats](N_P3Ch06c_MonoidalCats) - work in progress about monoidal categories in Haskell
 - [Chapter 7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/). 
     * Note [N_P3Ch07a_GameOfLife](N_P3Ch07a_GameOfLife) - Conway's Game of Life
     * Note [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad) - Loose notes about comonad.
