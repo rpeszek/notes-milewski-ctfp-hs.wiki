@@ -15,9 +15,9 @@ My focus was on
 * writing conceptual Haskell code to supplement code already in the book
 * including some equational reasoning proofs using Haskell code this is simpler but less general than the 
 mathematical approach in the book
-* expressing non-Hask categories in Haskell, in particular a simple directed graph category with the shape `A->B=>C`
+* expressing non-Hask categories in Haskell, in particular, a simple directed graph category with the shape `A->B=>C`
 * supplementing topics in the book with examples using that simple `A->B=>C` category
-* writing down some things that helped me internalize the concepts
+* writing down some thoughts that helped me internalize the concepts
 
 Reading some of these notes can feel out of context, unless corresponding chapter in the book is
 read first.  
