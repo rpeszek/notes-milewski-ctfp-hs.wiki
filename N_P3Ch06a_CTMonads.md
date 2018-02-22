@@ -154,7 +154,8 @@ Writer monad (taken from the above paper)
              return (s, a)
 ```
 
-satisfies needed laws. (TODO would be good to attach proof) 
+satisfies needed laws. (TODO would be good to attach proof)   
+I found that this is the same as `distributive` package `Data.Distributive` type class. 
 
 __List Example__:    
 
