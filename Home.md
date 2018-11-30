@@ -45,6 +45,7 @@ annotation
 - [Chapter 8. Functoriality](https://bartoszmilewski.com/2015/02/03/functoriality/). 
     * Note [N_P1Ch08a_BiFunctorAsFunctor](N_P1Ch08a_BiFunctorAsFunctor) - Product category in Haskell, combining conceptual packages `category-extras` and `data-category` Bifunctor is the same as `CFunctor`
     * Note [N_P1Ch08b_BiFunctorComposition](N_P1Ch08b_BiFunctorComposition) - Bifuntor composition presented as `CFunctor` composition.
+    * Note [N_P1Ch08c_BiFunctorNonHask](N_P1Ch08c_BiFunctorNonHask) - BiFunctors in more general setting, note about `Control.Arrow`.
 - [Chapter 10. Natural Transformations](https://bartoszmilewski.com/2015/04/07/natural-transformations/).  
     * Note [N_P1Ch10_NaturalTransformations](N_P1Ch10_NaturalTransformations) - Hask Natural Transformations
     * Note [N_P1Ch10b_NTsNonHask](N_P1Ch10b_NTsNonHask) - Non-Hask Natural Transformations

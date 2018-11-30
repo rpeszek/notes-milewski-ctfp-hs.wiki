@@ -60,7 +60,7 @@ For example, the following definition for bifunctors (which are functors too) is
 ```
 
 It amounts to establishing NT for each type variable separately. 
-For example, `type f :~~> g` is equivalent to `forall x . f x :~> g x` as shown here:
+For example:
 
 ```Haskell
  rep :: f :~~> g -> forall x . f x :~> g x
