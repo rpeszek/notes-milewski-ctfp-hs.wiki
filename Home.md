@@ -55,7 +55,7 @@ Work-in-progress (reader stay away):
 
 #### Notes about Part 2.  
 - [Chapter 2. Limits and Colimits](https://bartoszmilewski.com/2015/04/15/limits-and-colimits/).  
-    * Note [N_P2Ch02a_LimitsColimitsExtras](N_P2Ch02a_LimitsColimitsExtras) - `category-extras` Limit and Colimit in the context of the book
+    * Note [N_P2Ch02a_LimitsColimitsExtras](N_P2Ch02a_LimitsColimitsExtras) - `category-extras` Limit and Colimit in the context of the book, some notes about `Control.Arrow`
     * Note [N_P2Ch02b_Continuity](N_P2Ch02b_Continuity) - Continuity. Some not continuous Hask functors and 'dependently typed' proofs in Haskell
     * Note [N_P1Ch02c_Equalizer](N_P2Ch02c_Equalizer) - Equalizer. see how far I can go trying to define equalizer in Haskell
 - [Chapter 3. Free Monoids](https://bartoszmilewski.com/2015/07/21/free-monoids/).
