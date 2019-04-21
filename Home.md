@@ -73,7 +73,8 @@ in Haskell
 - [Chapter 6 Monads Categorically](https://bartoszmilewski.com/2016/12/27/monads-categorically/)
     * Note [N_P3Ch06a_CTMonads](N_P3Ch06a_CTMonads) - loose notes about monads, mostly written for myself
     * Note [N_P3Ch06b_FiniteMonads](N_P3Ch06b_FiniteMonads) - work in progress about monads on finite cats
-    * Note [N_P3Ch06c_MonoidalCats](N_P3Ch06c_MonoidalCats) - work in progress about monoidal categories in Haskell
+    * Note [N_P3Ch06c_MonoidalCats](N_P3Ch06c_MonoidalCats) - work in progress about monoidal categories in Haskell. There is a much better conceptual work available on this: 
+    [Greg Pfeil 'Monoiad'](https://github.com/sellout/category-parametric-talk/tree/master/monoiad)
 - [Chapter 7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/). 
     * Note [N_P3Ch07a_GameOfLife](N_P3Ch07a_GameOfLife) - Conway's Game of Life
     * Note [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad) - Loose notes about comonad.
