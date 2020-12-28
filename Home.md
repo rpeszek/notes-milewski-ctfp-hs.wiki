@@ -78,10 +78,10 @@ in Haskell
 - [Chapter 7 Comonads](https://bartoszmilewski.com/2017/01/02/comonads/). 
     * Note [N_P3Ch07a_GameOfLife](N_P3Ch07a_GameOfLife) - Conway's Game of Life
     * Note [N_P3Ch07b_Comonad](N_P3Ch07b_Comonad) - Loose notes about comonad.
-- [Chapter 8 F-Algeras](https://bartoszmilewski.com/2017/02/28/f-algebras/)
-    * Note [N_P3Ch08a_Falg](N_P3Ch08a_Falg) - About F-algeras, iso-equi recursion, uniqueness condition, example using finite category.
+- [Chapter 8 F-Algebras](https://bartoszmilewski.com/2017/02/28/f-algebras/)
+    * Note [N_P3Ch08a_Falg](N_P3Ch08a_Falg) - About F-, iso-equi recursion, uniqueness condition, example using finite category.
     * Note [N_P3Ch08b_FalgFreeMonad](N_P3Ch08b_FalgFreeMonad) - Relation between Free Monad and F-algebras.
-- [Chapter 9 Algeras for monads](https://bartoszmilewski.com/2017/03/14/algebras-for-monads/)
+- [Chapter 9 Algebras for monads](https://bartoszmilewski.com/2017/03/14/algebras-for-monads/)
     * Note [N_P3Ch09a_Talg](N_P3Ch09a_Talg) - Side-note about structure of the category of monad algebras for the monad obtained from free-forgetful adjunction
 - [Chapter 11 Kan Extensions](https://bartoszmilewski.com/2017/04/17/kan-extensions/) 
     * Note (N_P3Ch11a_KanExt)](N_P3Ch11a_KanExt) - Various notes on Kan Extensions
